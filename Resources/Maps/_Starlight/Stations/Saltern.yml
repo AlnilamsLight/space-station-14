@@ -35700,6 +35700,7 @@ entities:
       - ScienceBoards
       - CameraBoards
       - ShuttleBoards
+      - StarlightMechBoards
       - StarlightLawboards
       - StarlightCircuitImprinterLootable
 - proto: CleanerDispenser
